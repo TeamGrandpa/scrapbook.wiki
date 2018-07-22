@@ -13,10 +13,10 @@ Objects/Repositories:
 * image
 * caption
 * date uploaded(timestamp)
-* many-to-many(grandchildren)
+* many-to-many(kid)
 
 **Comments**
 * id
 * timestamp
 * content
-* many-to-one(grandchild)
+* many-to-one(kid)

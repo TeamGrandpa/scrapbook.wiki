@@ -1,6 +1,6 @@
 Objects/Repositories:
 
-**Grandchild**
+**Kid**
 * id
 * name
 * notification boolean

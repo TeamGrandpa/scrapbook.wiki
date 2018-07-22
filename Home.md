@@ -3,6 +3,7 @@ Objects/Repositories:
 **Grandchild**
 * id
 * name
+* notification boolean
 * birthday(age)
 * many-to-many(images)
 * one-to-many(comments)

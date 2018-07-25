@@ -5,14 +5,14 @@ Objects/Repositories:
 * name
 * notification boolean
 * birthday(age)
-* many-to-many(images)
+* one-to-many(images)
 
 **Images**
 * id
 * image
 * caption
 * date uploaded(timestamp)
-* many-to-many(kid)
+* many-to-one(kid)
 * one-to-many(comments)
 
 **Comments**

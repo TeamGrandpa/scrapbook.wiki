@@ -6,6 +6,7 @@ Objects/Repositories:
 * notification boolean
 * birthday(age)
 * one-to-many(images)
+* one-to-many(messages)
 
 **Images**
 * id
@@ -20,3 +21,9 @@ Objects/Repositories:
 * timestamp
 * content
 * many-to-one(images)
+
+**Messages**
+* id
+* timestamp
+* content
+* many-to-one(kid)

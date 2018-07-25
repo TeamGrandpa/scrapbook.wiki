@@ -6,7 +6,6 @@ Objects/Repositories:
 * notification boolean
 * birthday(age)
 * many-to-many(images)
-* one-to-many(comments)
 
 **Images**
 * id
@@ -14,9 +13,10 @@ Objects/Repositories:
 * caption
 * date uploaded(timestamp)
 * many-to-many(kid)
+* one-to-many(comments)
 
 **Comments**
 * id
 * timestamp
 * content
-* many-to-one(kid)
+* many-to-one(images)

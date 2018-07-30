@@ -3,6 +3,8 @@ Objects/Repositories:
 **Kid**
 * id
 * name
+* portrait Image URL
+* associated color
 * notification boolean
 * birthday(age)
 * one-to-many(images)
@@ -10,7 +12,7 @@ Objects/Repositories:
 
 **Images**
 * id
-* image
+* image URL
 * caption
 * date uploaded(timestamp)
 * many-to-one(kid)
@@ -19,6 +21,7 @@ Objects/Repositories:
 **Comments**
 * id
 * timestamp
+* author Id or author Name
 * content
 * many-to-one(images)
 
